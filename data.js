@@ -10,7 +10,7 @@ const DATA = {
   },
 
   etf: {
-    monde: { parts: 6, buy: 999.03 },
+    monde: { parts: 7, buy: 1171.44 },
     seniors: { parts: 14, buy: 1028.89 },
     juniors: { parts: 0, buy: 0 },
     petrole: { parts: 0, buy: 0},
